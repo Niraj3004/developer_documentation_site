@@ -5,7 +5,7 @@
 <br/>
 <br/>
 
-<h1>📚 Developers Documentation Site</h1>
+<h1>📚 Developer Documentation Site</h1>
 
 <p>A clean, modern, and comprehensive developer documentation platform — designed to help developers find what they need, fast.</p>
 
